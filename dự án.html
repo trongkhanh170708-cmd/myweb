@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>dự án nhỏ</title>
+</head>
+
+<style type="text/css">
+	.init{margin: 20px; 
+		padding: 10px; 
+		border-style: solid;
+		background-color:lightcyan;
+		border-radius: 0px;
+		font-family: blenda ;
+		font-size: 20px;
+	}
+    
+    .header {
+      display: flex;
+      color: red;
+      align-items: center;
+      border-radius: 8px;
+      /*box-shadow: 0 0 8px;*/
+    }
+    .logo {
+      flex: 1;
+      text-align: center;
+    }
+    .logo img {
+      max-height: 120px;
+    }
+    .title {
+      flex: 3;
+      font-size: 30px;
+      font-weight: bold;
+      color: blueviolet;
+      text-align: center;
+    }
+
+	 /* Định dạng cho thanh menu */
+        nav {
+            background-color: seagreen;
+            overflow: hidden;
+            margin: 20px;
+            justify-content: center;
+            display: flex;
+            /*justify-content: space-between; */ /* Giãn đều nhau */
+            /*flex-grow: 1; */
+        }
+            
+
+    /* Định dạng cho các liên kết trong menu */
+        nav a {
+            float: left;
+            display: block;
+            color: yellow;
+            text-align: center;
+            padding: 15px;
+            text-decoration: none;
+        }
+
+    /* Hiệu ứng khi di chuột vào liên kết trong menu */
+        nav a:hover {
+            background-color: yellow;
+            color: red;
+        }
+
+	/* Định dạng menu con */
+        .dropdown {
+            float: left;
+            overflow: hidden;
+        }
+        .dropdown .dropbtn {
+            font-size: 16px;  
+            border: none;
+            outline: none;
+            color: yellow;
+            padding: 14px 16px;
+            background-color: inherit;
+            font-family: inherit;
+            margin: 0;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: lightskyblue;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+            z-index: 1;
+        }
+
+        /* CSS link trong menu con */
+        .dropdown-content a {
+            float: none;
+            color: blue;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            text-align: left;
+        }
+	/* Hiệu ứng khi di chuột vào liên kết trong menu */
+        .dropdown-content a:hover {
+            background-color: #ddd;
+            color: red;
+            background-color: yellow;
+            color: red;
+        }
+		
+	   .dropdown:hover .dropdown-content {
+            display: block;
+        }
+        
+    .main {margin: 10px;
+      display: grid ;
+      grid-wrap: wrap;
+      padding: 10px;
+      gap: 25px; /* Giãn khoảng cách giữa các ô */
+    }
+
+    .box {
+      flex: 1  calc(50% - 30px);
+      padding: 5px;
+      border: 15px solid;
+      box-sizing: border-box;
+      background-color: LightGoldenrod;
+    }
+
+    /* Chân trang */
+    .footer{color: violet;
+		border-radius: 10px;
+		padding: 20px;
+	}
+	
+    h1{color: blue; font-family: tahoma;}
+</style>
+
+<body>
+
+<div class="init header">
+  <div class="logo">
+    <img src="https://img.freepik.com/vector-cao-cap/thiet-ke-logo-linh-vat-hoat-hinh-hinh-chuot-hamster_779267-855.jpg">
+  </div>
+  <div class="title">
+    Tây Ban Nha
+  </div>
+</div>
+
+	
+<!-- Thanh menu -->
+    <nav>
+        <a href="#home">Trang chủ</a>
+        <a href="#about">Giới thiệu</a> 
+      
+        <!-- Menu Dịch vụ có menu con -->
+        <div class="dropdown">
+            <button class="dropbtn">Lựa chọn</button>
+            <div class="dropdown-content">
+                <a href="#sub1"> Giới thiệu chung </a>
+                <a href="#sub2"> Hình ảnh tiêu biểu </a>
+                <a href="#sub3"> Bài hát truyền thống </a>
+                <a href="#sub4"> Ẩm thực truyền thống </a>
+                
+            </div>
+        </div>
+        <a href="#contact">Liên hệ</a>
+        <a href="tên thành viên.html" target="_blank">Về chúng tôi</a>
+        <a href="https://ngoccs.edu.vn" target="_blank">Người hướng dẫn</a>
+    </nav>
+
+		
+	<div class="main">
+	
+        <div class="box"> 
+            <h1 ><b> Giới thiệu chung </b> </h1>
+            <table>
+            <tr style="font-style: oblique "> <td width="700">    
+            <b> Tây Ban Nha Là quốc gia nằm trên bán đảo Iberia phía Tây Nam châu Âu, nổi tiếng với nền văn hóa đặc sắc, lịch sử lâu đời và cảnh quan đa dạng. Đây là quốc gia quân chủ lập hiến, thành viên Liên minh châu Âu (EU), có nền kinh tế phát triển cao.</b> <br>
+            <b> Và là một trong những quốc gia có nền văn hóa đặc sắc nhất trên thế giới. Do từng có hệ thống thuộc địa rộng lớn vào thế kỉ 16 nên những ảnh hưởng văn hóa của Tây Ban Nha đã trải rộng trên khắp thế giới với những lễ hội nổi tiếng như đấu bò tót, ném cà chua,.. </b> <br>
+
+            </td>
+            <td>
+                <img src="https://ik.imagekit.io/tvlk/blog/2021/11/tay-ban-nha-noi-tieng-ve-cai-gi-2.jpg?tr=q-70,c-at_max,w-900,h-300">
+            </td>
+        </tr>
+    </table>
+            <p style="color: red;"> <em> Tác giả </em>
+        </div>
+        <div class="box">
+            <h1><b> Hình ảnh tiêu biêu</b></h1>
+
+           <img src="https://media.istockphoto.com/id/1138175909/vi/anh/phong-c%E1%BA%A3nh-v%E1%BB%9Bi-garachico.jpg?s=612x612&w=0&k=20&c=1ZaiYj8OYQI6_ABWkwyISjkNPklsuUv9dCIMeO65pGE=">
+           <img src="https://media.istockphoto.com/id/626171934/vi/anh/tapas-t%C3%A2y-ban-nha-v%C3%A0-sangria.jpg?s=612x612&w=0&k=20&c=W9scYEg1seX94nvIfH07cmfCwhZIA2PLVmRE087znkE=">
+           <img src="https://media.istockphoto.com/id/916156966/vi/anh/c%E1%BA%A7u-puente-nuevo-c%E1%BB%A7a-ronda-t%C3%A2y-ban-nha.jpg?s=612x612&w=0&k=20&c=AC9gj1KKUGfXQ5ZerpJzfsAG89FRNLHSSTZ-BcQIIhs=">
+           <img src="https://media.istockphoto.com/id/1124706051/vi/anh/porte-de-soller-palma-mallorca.jpg?s=612x612&w=0&k=20&c=eKHuSvITInPWigwz5BSc3Z1bGIIheQS77k4BKuETnjU=">
+        </div>
+        <div class="box">
+            <h1> Bài hát truyền thống </h1>
+           <audio controls> <source src="C:\Users\NCPC\Downloads\Quốc ca Tây Ban Nha  Hành khúc Hoàng gia La Marcha Real.mp3"></audio>
+        </div>
+        <div class="box">
+            <h1><b> Ẩm thực truyền thống</b></h1>
+            <video width="100%" height="auto" controls><source src="C:\Users\NCPC\Downloads\videoplayback.mp4"></video>
+        </div>
+    
+
+	</div>
+	   
+    <div class="init" style="background-color:lightskyblue; box-shadow: 0 0 8px;">
+     <form>
+        <h2 style="color:#0d47a1; text-align:center;">
+    📋 Góp ý cho dự án : Giới thiệu về Tây Ban 
+        </h2>
+       <p> <label>Họ và tên:</label>
+        <input type="text"></p>
+
+        <p><label>Lớp:</label>
+        <input type="text"></p>
+
+        <p><label>Email:</label>
+        <input type="email"></p>
+
+        <p><label>Góp ý:</label>
+        <textarea rows="5"></textarea></p>
+
+        <button type="submit">👉 Gửi góp ý</button>
+    </form>
+    </div>
+
+	<div class="init footer"> 
+		<div style="color: red;"><b> Tác giả: Phan Trọng Khánh</b> </div>
+		<div style="color: blue;"><b> 📧 Địa chỉ: Lớp 12A3 - THPT NBK - Gia Lai</b> </div>
+        <div style="color: violet;"> <b>📧 Email: trongkhanh170708@gmail.com </b></div>
+
+	</div>
+</body>
+</html>
